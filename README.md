@@ -8,9 +8,7 @@ Le jour de la course, les tapis de chronométrage envoient les passages des cour
 
 ![Le classement en direct](docs/classement.jpg)
 
-## Le brief
-
-> Ce projet est un cas d'étude. La course et ses coureurs sont fictifs ; le brief sert à justifier les choix techniques.
+## Le besoin
 
 C'est le même organisateur que [les inscriptions](https://github.com/brakan1337/inscriptions-trail), pour un tout autre besoin. Les inscriptions s'étalent sur des mois et tournent très bien en PHP sur un hébergement mutualisé.
 
